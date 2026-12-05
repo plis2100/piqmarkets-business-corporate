@@ -1,9 +1,4 @@
 {
-  "00151d5eb2573c43b8bbb83ba1e64019e4a80f0aac993419be7271b17f1a6891": {
-    "first_seen": "2026-11-21T17:29:05.615040+00:00",
-    "link": "https://piqmarkets.com/story/england-consults-on-limiting-liquid-bbls-as-clinics-push-black-friday-deals",
-    "title": "England consults on limiting liquid BBLs as clinics push Black Friday deals"
-  },
   "00929cc484e53ea1d8f8968492eeb0278f40ad287117a559112509fae32de6bc": {
     "first_seen": "2026-11-28T01:57:54.486963+00:00",
     "link": "https://piqmarkets.com/story/glass-lewis-backs-vail-resorts-board-ahead-of-december-14-vote",
@@ -204,6 +199,11 @@
     "link": "https://piqmarkets.com/story/t-rowe-price-closes-880m-fund-for-late-stage-private-companies",
     "title": "T. Rowe Price closes $880M fund for late-stage private companies"
   },
+  "1f7c1c62730044e639588e063f7d0bf39470292b631ef5e1107ec8e5f0bd3f19": {
+    "first_seen": "2026-12-05T00:55:50.737510+00:00",
+    "link": "https://piqmarkets.com/story/kura-sushi-expands-shinkansen-deliveries-of-morning-caught-seafood",
+    "title": "Kura Sushi expands shinkansen deliveries of morning-caught seafood"
+  },
   "2076aec2253233351dfa68edcee4c7c8dcf76b81ebb8cd038f57f0673039d5bf": {
     "first_seen": "2026-11-24T18:52:56.074480+00:00",
     "link": "https://piqmarkets.com/story/blackstone-warburg-pincus-apollo-in-talks-to-back-gtcr-s-50b-global-payments-deal",
@@ -304,6 +304,11 @@
     "link": "https://piqmarkets.com/story/uber-and-nuro-begin-testing-driverless-lucid-suvs-in-san-francisco",
     "title": "Uber and Nuro begin testing driverless Lucid SUVs in San Francisco"
   },
+  "2be6fb03845e46eacebf272305c97910fbb9e9f49f3f1fc2b3dcededa0f20d1d": {
+    "first_seen": "2026-12-05T00:55:50.737510+00:00",
+    "link": "https://piqmarkets.com/story/openai-annualized-revenue-near-50b-flat-from-two-months-earlier",
+    "title": "OpenAI annualized revenue near $50B, flat from two months earlier"
+  },
   "2d02f87bafaef3df8df9ef59658c7b173e92f8736e9668ae9dcc327a04133676": {
     "first_seen": "2026-11-24T06:57:24.273130+00:00",
     "link": "https://piqmarkets.com/story/figma-engineer-sues-alleging-forced-confrontations-with-harassers",
@@ -313,11 +318,6 @@
     "first_seen": "2026-11-25T12:49:46.772658+00:00",
     "link": "https://piqmarkets.com/story/bangladesh-garment-workers-win-36-minimum-wage-rise-after-protests",
     "title": "Bangladesh garment workers win 36% minimum wage rise after protests"
-  },
-  "2deff6d5abb552d35cc58e76cc9125b794ae8c69368b52feaf96e1816e0acf1e": {
-    "first_seen": "2026-11-21T17:29:05.615040+00:00",
-    "link": "https://piqmarkets.com/story/shortical-licenses-actor-aki-avni-s-face-for-fully-ai-microdrama-series",
-    "title": "Shortical licenses actor Aki Avni's face for fully AI microdrama series"
   },
   "2e5bea3e02f2d57453b29846c5c3ec0f847057215a3df1a7f53da29ae07553b5": {
     "first_seen": "2026-11-23T10:44:01.703184+00:00",
@@ -479,20 +479,10 @@
     "link": "https://piqmarkets.com/story/mobico-reports-191-1m-first-half-operating-profit-ahead-of-2-32b-takeover",
     "title": "Mobico reports £191.1M first-half operating profit ahead of £2.32B takeover"
   },
-  "3f05deb4b5492e9d66f3938773a128f8b80e1c820641528939c4cdb46efa20be": {
-    "first_seen": "2026-11-21T17:29:05.615040+00:00",
-    "link": "https://piqmarkets.com/story/hoffman-ev-shows-badger-a-tesla-model-3-converted-into-a-van",
-    "title": "Hoffman EV shows Badger, a Tesla Model 3 converted into a van"
-  },
   "3f8923a4a713b35f9a0a1560e16faa5be6edd0c4a87d97fe2c35dd993b17b8a9": {
     "first_seen": "2026-11-26T15:10:56.307163+00:00",
     "link": "https://piqmarkets.com/story/unicredit-seeks-commerzbank-board-overhaul-names-orcel-as-chairman",
     "title": "UniCredit seeks Commerzbank board overhaul, names Orcel as chairman"
-  },
-  "4159e9bdb4758499a7da769dc2f278c161394f7f8b522c6c3ed1679a8556d58c": {
-    "first_seen": "2026-11-21T23:13:08.535524+00:00",
-    "link": "https://piqmarkets.com/story/hotel-chocolat-recalls-several-christmas-boxes-over-salmonella-risk",
-    "title": "Hotel Chocolat recalls several Christmas boxes over salmonella risk"
   },
   "422f9bf132ccac0a24d543c80916a7b3e3a5954d69158f9b52cb09150007c119": {
     "first_seen": "2026-12-04T17:55:23.990597+00:00",
@@ -624,11 +614,6 @@
     "link": "https://piqmarkets.com/story/uber-driver-says-paperwork-error-led-to-account-deactivation",
     "title": "Uber driver says paperwork error led to account deactivation"
   },
-  "54fa9c794ce9492db6afaa78a093e1cffaf600e3615ff086c5dec01a7c480a1e": {
-    "first_seen": "2026-11-22T03:15:13.888154+00:00",
-    "link": "https://piqmarkets.com/story/sanrio-pushes-into-video-games-to-reach-younger-fans-beyond-stores",
-    "title": "Sanrio pushes into video games to reach younger fans beyond stores"
-  },
   "552de22e32357dbe55b4b0aa970ad92725c4f158b868280a11f2a91f077eaa6f": {
     "first_seen": "2026-11-25T03:01:40.715978+00:00",
     "link": "https://piqmarkets.com/story/german-private-equity-targets-japan-engine-parts-suppliers-as-ev-shift-slows",
@@ -643,11 +628,6 @@
     "first_seen": "2026-12-02T10:47:41.793329+00:00",
     "link": "https://piqmarkets.com/story/warren-buffett-dies-at-96-leaving-a-japan-trading-house-legacy",
     "title": "Warren Buffett dies at 96, leaving a Japan trading house legacy"
-  },
-  "569bb0144510adc45806c76491cb2167fce5465f0fa049bd29a7d75df697cf3b": {
-    "first_seen": "2026-11-21T23:13:08.535524+00:00",
-    "link": "https://piqmarkets.com/story/ig-metall-calls-23-000-german-workers-to-strike-monday",
-    "title": "IG Metall calls 23,000 German workers to strike Monday"
   },
   "56d5f3bd872d0ab7add344cf8d11921f10ac5d5d2f71f973c847c06a0464c20c": {
     "first_seen": "2026-11-30T08:19:10.946898+00:00",
@@ -708,6 +688,11 @@
     "first_seen": "2026-12-04T17:55:23.990597+00:00",
     "link": "https://piqmarkets.com/story/amazon-confirms-layoffs-at-goodreads-disputes-full-engineering-team-cut",
     "title": "Amazon confirms layoffs at Goodreads, disputes full engineering team cut"
+  },
+  "6226e2e6acf9f9f3ca7f7ad9e617b744cde914cb53127df1e83f038f3ad23808": {
+    "first_seen": "2026-12-05T00:55:50.737510+00:00",
+    "link": "https://piqmarkets.com/story/icahn-enterprises-shares-hit-record-low-on-bondholder-adviser-report",
+    "title": "Icahn Enterprises shares hit record low on bondholder adviser report"
   },
   "62345cff8a2fa8f2b9f913487503c5eade9ee8c060de3961ab5fbcef758e3099": {
     "first_seen": "2026-11-23T10:44:01.703184+00:00",
@@ -1064,6 +1049,11 @@
     "link": "https://piqmarkets.com/story/microsoft-to-move-main-london-office-to-king-s-cross-in-2028",
     "title": "Microsoft to move main London office to King's Cross in 2028"
   },
+  "879cf94d58658eac6882790c4772d90e6826c47746d945311db00d529a1832ff": {
+    "first_seen": "2026-12-05T00:55:50.737510+00:00",
+    "link": "https://piqmarkets.com/story/wef-board-offers-chair-role-to-lagarde-after-schwab-resignation",
+    "title": "WEF board offers chair role to Lagarde after Schwab resignation"
+  },
   "88e4a7a80b27c0835bea0431fda65ab26cc645a4a889c318e527ccd2fb4e182b": {
     "first_seen": "2026-11-23T22:37:46.904838+00:00",
     "link": "https://piqmarkets.com/story/crowdstrike-to-buy-zscaler-in-about-43-9-billion-all-stock-deal",
@@ -1164,10 +1154,10 @@
     "link": "https://piqmarkets.com/story/volkswagen-tells-mumbai-court-rivals-use-same-10-parts-tariff",
     "title": "Volkswagen tells Mumbai court rivals use same 10% parts tariff"
   },
-  "97708706c1de5d302a905d49b1b63dc2d37ebfbe0581d2f201a2b39a55784d99": {
-    "first_seen": "2026-11-22T03:15:13.888154+00:00",
-    "link": "https://piqmarkets.com/story/paolo-bulgari-jeweller-who-led-family-luxury-house-dies-at-89",
-    "title": "Paolo Bulgari, jeweller who led family luxury house, dies at 89"
+  "98d164a69bd7120ef9d93dfcb9b859669302edd18b9be13c2c7e8b3fb3a5f8ba": {
+    "first_seen": "2026-12-05T00:55:50.737510+00:00",
+    "link": "https://piqmarkets.com/story/token-terminal-agrees-to-buy-artemis-crypto-data-business",
+    "title": "Token Terminal agrees to buy Artemis crypto data business"
   },
   "98d3ec32e45b3d66a49e2b2f2eb9974891457abd122097f457b065b20d5953bb": {
     "first_seen": "2026-11-25T22:29:27.307364+00:00",
@@ -1634,6 +1624,11 @@
     "link": "https://piqmarkets.com/story/eight-sleep-offers-free-replacements-after-firmware-disables-older-pod-hubs",
     "title": "Eight Sleep offers free replacements after firmware disables older Pod hubs"
   },
+  "cbb96bb9d5e95a71abadeca5bbdc718eceded3dbb96be25bc97f71b076cc6b0d": {
+    "first_seen": "2026-12-05T00:55:50.737510+00:00",
+    "link": "https://piqmarkets.com/story/humanoid-robot-startup-foundation-faces-cash-crunch-after-co-founder-firing",
+    "title": "Humanoid robot startup Foundation faces cash crunch after co-founder firing"
+  },
   "ce3d94ce7610f222e06ebde81fceb66aa54d85fa7df732075eae2e3757c6d95a": {
     "first_seen": "2026-11-22T20:19:45.799146+00:00",
     "link": "https://piqmarkets.com/story/k-k-property-reports-alleged-extortion-bid-over-one-stanley-to-hong-kong-police",
@@ -1673,6 +1668,11 @@
     "first_seen": "2026-11-26T05:00:00.426674+00:00",
     "link": "https://piqmarkets.com/story/some-brands-sit-out-black-friday-to-protect-margins",
     "title": "Some brands sit out Black Friday to protect margins"
+  },
+  "d2b0550a034f151938ebbb382c953ecd55828591c194d49c51070b6b1df7b7c5": {
+    "first_seen": "2026-12-05T00:55:50.737510+00:00",
+    "link": "https://piqmarkets.com/story/ukrainian-bookstores-report-falling-sales-as-war-and-uncertainty-cut-demand",
+    "title": "Ukrainian bookstores report falling sales as war and uncertainty cut demand"
   },
   "d2b195ef11889f9ec25bdedba79130a32e660246cc87fdb1ae5c185a5e6f0f8a": {
     "first_seen": "2026-11-23T22:37:46.904838+00:00",
