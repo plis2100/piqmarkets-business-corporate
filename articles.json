@@ -34,11 +34,6 @@
     "link": "https://piqmarkets.com/story/half-of-ukraine-s-10-largest-retailers-posted-losses-in-first-nine-months-of-2026",
     "title": "Half of Ukraine's 10 largest retailers posted losses in first nine months of 2026"
   },
-  "048b58e8a6493aee795a3b470117620908c862aa49105651a6a2642c2dc82d22": {
-    "first_seen": "2026-11-25T03:01:40.715978+00:00",
-    "link": "https://piqmarkets.com/story/maple-raises-5-3m-seed-to-build-ai-agents-that-cannot-read-user-data",
-    "title": "Maple raises $5.3M seed to build AI agents that cannot read user data"
-  },
   "0498344fade888bf042006e3809fab08a77ef3a6450b5d9f7a8af907e01f6a31": {
     "first_seen": "2026-12-06T23:19:37.836710+00:00",
     "link": "https://piqmarkets.com/story/sipri-china-defence-firm-revenue-up-3-2-to-98b-in-2025",
@@ -99,11 +94,6 @@
     "link": "https://piqmarkets.com/story/wuxi-apptec-starts-operations-at-delaware-plant-its-largest-us-site",
     "title": "WuXi AppTec starts operations at Delaware plant, its largest US site"
   },
-  "0e0b23113eccd2f960d4e599ebe94d0b2cfa0d030fa1f0c4ff91a0a590448050": {
-    "first_seen": "2026-11-25T03:01:40.715978+00:00",
-    "link": "https://piqmarkets.com/story/south-korea-consumer-goods-exports-hit-record-28-65b",
-    "title": "South Korea consumer goods exports hit record $28.65B"
-  },
   "0e9acb861352c6bc6b1962b99faee7cbead498fa5f5c7725c285aeb3787baf83": {
     "first_seen": "2026-12-06T17:05:04.198550+00:00",
     "link": "https://piqmarkets.com/story/spicejet-auditors-disclaim-opinion-on-fy26-accounts-flag-survival-doubt",
@@ -149,6 +139,11 @@
     "link": "https://piqmarkets.com/story/kroger-third-quarter-identical-sales-rise-0-1-missing-lseg-estimates",
     "title": "Kroger third-quarter identical sales rise 0.1%, missing LSEG estimates"
   },
+  "1665f097f95fb7a79513ba9ac7de6bfc5992aa00a9c90cbd24868d3a65fc1728": {
+    "first_seen": "2026-12-09T05:40:50.297948+00:00",
+    "link": "https://piqmarkets.com/story/china-ev-slump-pushes-catl-pricing-power-under-pressure",
+    "title": "China EV slump pushes CATL pricing power under pressure"
+  },
   "16cf27e73b4f4a89817c55a96340b1ee77da8b8ec355b303b218c01446925598": {
     "first_seen": "2026-11-27T18:56:20.121955+00:00",
     "link": "https://piqmarkets.com/story/toyota-joint-venture-to-launch-generator-equipped-ev-in-china",
@@ -183,6 +178,11 @@
     "first_seen": "2026-11-27T08:25:26.774747+00:00",
     "link": "https://piqmarkets.com/story/amazon-staff-to-strike-and-rally-on-busiest-weekend-of-the-year",
     "title": "Amazon staff to strike and rally on busiest weekend of the year"
+  },
+  "1b76695201a4543c7dff472548ad121aa9bcca90e6b0cd8e66381ca83b138b7a": {
+    "first_seen": "2026-12-09T05:40:50.297948+00:00",
+    "link": "https://piqmarkets.com/story/uk-executive-pay-push-targets-us-level-packages-taskforce-member-says",
+    "title": "UK executive pay push targets US-level packages, taskforce member says"
   },
   "1beb4b0d4b9c951a0e36cf2dd9f59d439ea9659ac4860c3476fa1868041ce763": {
     "first_seen": "2026-11-26T15:10:56.307163+00:00",
@@ -314,6 +314,11 @@
     "link": "https://piqmarkets.com/story/musk-pledges-annual-spacex-share-for-every-us-child",
     "title": "Musk pledges annual SpaceX share for every US child"
   },
+  "29bcec23cc526d09b523f4c4ffcc622540b0bb3150942e6dd70dbe984fd13e10": {
+    "first_seen": "2026-12-09T05:40:50.297948+00:00",
+    "link": "https://piqmarkets.com/story/huntington-and-cabell-county-announce-38-million-opioid-settlement",
+    "title": "Huntington and Cabell County announce $38 million opioid settlement"
+  },
   "29d50bcdf5fdb101bcd0275d17241960e9783bad03e7ea3e2a4d62c15d0fb535": {
     "first_seen": "2026-12-08T20:22:50.593280+00:00",
     "link": "https://piqmarkets.com/story/hyundai-launches-staria-electric-minivan-in-japan-on-december-8",
@@ -374,6 +379,11 @@
     "link": "https://piqmarkets.com/story/proposed-us-biotech-investment-curbs-stall-china-drug-deals",
     "title": "Proposed US biotech investment curbs stall China drug deals"
   },
+  "30bb0853fc012f096e8a923d3ed376159e8da56e72e55992431e4fd8193b98c4": {
+    "first_seen": "2026-12-09T05:40:50.297948+00:00",
+    "link": "https://piqmarkets.com/story/samsung-agrees-to-buy-modexus-solutions-for-14-46-billion",
+    "title": "Samsung agrees to buy Modexus Solutions for $14.46 billion"
+  },
   "3161ec3855c008f51b9449552d497256d6fe63069ed6e6d81a064d689148008e": {
     "first_seen": "2026-12-08T20:22:50.593280+00:00",
     "link": "https://piqmarkets.com/story/saudi-consortium-explores-10-billion-manchester-united-bid-reports-say",
@@ -393,6 +403,11 @@
     "first_seen": "2026-11-26T15:10:56.307163+00:00",
     "link": "https://piqmarkets.com/story/altria-says-it-is-weighing-a-possible-cash-offer-for-imperial-brands",
     "title": "Altria says it is weighing a possible cash offer for Imperial Brands"
+  },
+  "330fa0ef651fd8604b1c7d03438d6f3c1d1e4a0a7908be671e0bda1d0fc2ce65": {
+    "first_seen": "2026-12-09T05:40:50.297948+00:00",
+    "link": "https://piqmarkets.com/story/ferrari-boss-says-luce-ev-launched-in-wrong-colour",
+    "title": "Ferrari boss says Luce EV launched in wrong colour"
   },
   "3319fff6c973e6efacbdc61861bb427b396d64f76759c82d66945ccbb23dc5a6": {
     "first_seen": "2026-11-30T22:29:55.495011+00:00",
@@ -419,20 +434,10 @@
     "link": "https://piqmarkets.com/story/new-york-times-sues-spacexsi-in-san-francisco-court-over-grok-training",
     "title": "New York Times sues SpaceXSI in San Francisco court over Grok training"
   },
-  "354ce2f820b6e06a9afce7f8b05cd7b75f4fc6ec05305bf2a1436375454c93e9": {
-    "first_seen": "2026-11-25T03:01:40.715978+00:00",
-    "link": "https://piqmarkets.com/story/huawei-says-2025-patent-licensing-revenue-reached-800-million",
-    "title": "Huawei says 2025 patent licensing revenue reached $800 million"
-  },
   "3563ff00433e6cef0650906f4e07d1477ee8de105e2af80b0ef5e5c644678b04": {
     "first_seen": "2026-11-30T22:29:55.495011+00:00",
     "link": "https://piqmarkets.com/story/business-insider-readers-split-54-to-45-against-huang-s-nvidia-return",
     "title": "Business Insider readers split 54% to 45% against Huang's Nvidia return"
-  },
-  "35b5bde2be5e99ea70a01df2afba553fe557059d32d97d61163db6e8a1a3ca66": {
-    "first_seen": "2026-11-25T03:01:40.715978+00:00",
-    "link": "https://piqmarkets.com/story/toshiba-and-hitachi-set-up-cyberdefense-units-for-critical-infrastructure",
-    "title": "Toshiba and Hitachi set up cyberdefense units for critical infrastructure"
   },
   "3602716b28ebae41d508cdf22477c524555471e3aaa562f4d2643f9ccbb296cc": {
     "first_seen": "2026-11-26T15:10:56.307163+00:00",
@@ -443,6 +448,11 @@
     "first_seen": "2026-11-26T05:00:00.426674+00:00",
     "link": "https://piqmarkets.com/story/two-adani-controlled-firms-seek-at-least-220-million-in-public-bond-sale",
     "title": "Two Adani-controlled firms seek at least $220 million in public bond sale"
+  },
+  "37107d4da7652db22f32974ce95d4c0768e3b3b9dcd5f9989f5675f6064d599a": {
+    "first_seen": "2026-12-09T05:40:50.297948+00:00",
+    "link": "https://piqmarkets.com/story/kkr-blackstone-lead-race-for-tepco-power-assets-sources-say",
+    "title": "KKR, Blackstone lead race for Tepco power assets, sources say"
   },
   "37a358d5df3fbcd3bc78c3cba35027765d3a5aa2e7ea52a204845e3b8c508709": {
     "first_seen": "2026-11-30T22:29:55.495011+00:00",
@@ -464,15 +474,15 @@
     "link": "https://piqmarkets.com/story/jetro-survey-finds-chinese-rivals-gaining-on-japanese-firms-abroad",
     "title": "JETRO survey finds Chinese rivals gaining on Japanese firms abroad"
   },
+  "3a0c624f08c55cf73be90746cb5905117b088160fc3129bb4afba6da041c663b": {
+    "first_seen": "2026-12-09T05:40:50.297948+00:00",
+    "link": "https://piqmarkets.com/story/berkshire-13f-shows-27-5-million-bank-of-america-shares-sold-in-third-quarter",
+    "title": "Berkshire 13F shows 27.5 million Bank of America shares sold in third quarter"
+  },
   "3a0e5590f3147d1c6f13ef4e6611357ff690dabfa543aa4aadd1f767951cd11a": {
     "first_seen": "2026-12-08T20:22:50.593280+00:00",
     "link": "https://piqmarkets.com/story/chrysalis-holdings-names-ravi-varma-chief-operating-officer",
     "title": "Chrysalis Holdings names Ravi Varma chief operating officer"
-  },
-  "3a14eeee343f74ad5a4e37a5a70622a5b618d8df868222ca9a8816d22df9af1e": {
-    "first_seen": "2026-11-25T03:01:40.715978+00:00",
-    "link": "https://piqmarkets.com/story/hdbank-plans-global-bond-sale-and-syndicated-loan-for-growth",
-    "title": "HDBank plans global bond sale and syndicated loan for growth"
   },
   "3aa70e57c0ebdf3a648d26e44ccda60aac285f98f61488f709d93b8e13445fee": {
     "first_seen": "2026-12-01T11:45:42.105157+00:00",
@@ -488,11 +498,6 @@
     "first_seen": "2026-12-02T10:47:41.793329+00:00",
     "link": "https://piqmarkets.com/story/channel-4-pulls-huw-edwards-documentary-hours-before-broadcast",
     "title": "Channel 4 pulls Huw Edwards documentary hours before broadcast"
-  },
-  "3d7ae844b08447efffd7f970ed947fe9f9d71e017f35b5494842b1f5d1667b88": {
-    "first_seen": "2026-11-25T12:49:46.772658+00:00",
-    "link": "https://piqmarkets.com/story/mobico-reports-191-1m-first-half-operating-profit-ahead-of-2-32b-takeover",
-    "title": "Mobico reports £191.1M first-half operating profit ahead of £2.32B takeover"
   },
   "3f8923a4a713b35f9a0a1560e16faa5be6edd0c4a87d97fe2c35dd993b17b8a9": {
     "first_seen": "2026-11-26T15:10:56.307163+00:00",
@@ -619,11 +624,6 @@
     "link": "https://piqmarkets.com/story/whi-holdings-pulls-tokyo-ipo-after-cyberattack-exposed-personal-data",
     "title": "WHI Holdings pulls Tokyo IPO after cyberattack exposed personal data"
   },
-  "51c6c11119c72bad94f6d0f48d1bdc268f4b983f0949530f0659eaa9aac76845": {
-    "first_seen": "2026-11-25T12:49:46.772658+00:00",
-    "link": "https://piqmarkets.com/story/byd-apologizes-for-swapped-wheel-rims-on-some-china-market-da-tang-suvs",
-    "title": "BYD apologizes for swapped wheel rims on some China-market Da Tang SUVs"
-  },
   "5274b88ce31f7e41496c7d1a3e52d6fc15eca39d6bdc9aeebf90d06bd2dc94ed": {
     "first_seen": "2026-12-01T11:45:42.105157+00:00",
     "link": "https://piqmarkets.com/story/airasia-wins-improved-credit-terms-from-petronas-unit-and-mahb-sources-say",
@@ -643,6 +643,11 @@
     "first_seen": "2026-11-28T01:57:54.486963+00:00",
     "link": "https://piqmarkets.com/story/two-american-airlines-737s-clip-wings-while-taxiing-at-reagan-airport",
     "title": "Two American Airlines 737s clip wings while taxiing at Reagan airport"
+  },
+  "542dd81a310c1387a2c5d876b375d079397be1a126052c16f5b1dcb258417ad8": {
+    "first_seen": "2026-12-09T05:40:50.297948+00:00",
+    "link": "https://piqmarkets.com/story/mecka-raises-126m-at-1-4b-valuation-two-months-after-series-b",
+    "title": "Mecka raises $126M at $1.4B valuation two months after Series B"
   },
   "54a0b3c7f123e87b802f3d3c67ddcd5c15b3ef6a25ffd576f6e0cccd0b3363c1": {
     "first_seen": "2026-12-08T20:22:50.593280+00:00",
@@ -714,10 +719,10 @@
     "link": "https://piqmarkets.com/story/ayala-seeks-deeper-mitsubishi-ties-to-lift-property-business",
     "title": "Ayala seeks deeper Mitsubishi ties to lift property business"
   },
-  "6342eb71d4e5fd3162f2f684a142f396877fdaa19007406984e8db5524543052": {
-    "first_seen": "2026-11-25T12:49:46.772658+00:00",
-    "link": "https://piqmarkets.com/story/nvidia-board-reinstates-jensen-huang-as-ceo-after-scandal-resignation",
-    "title": "Nvidia board reinstates Jensen Huang as CEO after scandal resignation"
+  "637f8c309f57a4c8c21ceecc9f7e935d52d63a4660cdc487cfe765b8f4c0b5c5": {
+    "first_seen": "2026-12-09T05:40:50.297948+00:00",
+    "link": "https://piqmarkets.com/story/nestle-investigates-possible-cyber-incident-after-80m-ransom-demand",
+    "title": "Nestlé investigates possible cyber incident after $80M ransom demand"
   },
   "63d0da48116315a35c3f06691a9f40eec960327e24c04e23b0870f5798187514": {
     "first_seen": "2026-12-07T08:02:55.416289+00:00",
@@ -728,11 +733,6 @@
     "first_seen": "2026-12-07T21:50:50.117507+00:00",
     "link": "https://piqmarkets.com/story/ackman-s-pershing-square-switched-legal-ai-to-legora-invested-20m",
     "title": "Ackman's Pershing Square switched legal AI to Legora, invested $20M"
-  },
-  "657d2b75bdaf6ccd0b6ea010b077b36ffab56e2103ae268db2325ad2935fcab9": {
-    "first_seen": "2026-11-25T12:49:46.772658+00:00",
-    "link": "https://piqmarkets.com/story/uk-watchdog-says-colman-s-sale-could-address-unilever-mccormick-concerns",
-    "title": "UK watchdog says Colman's sale could address Unilever-McCormick concerns"
   },
   "65f75497cc1df1ba9e05f461b9e3763d5edc4ca4a3cc57e89695f6d51ee45c62": {
     "first_seen": "2026-12-04T08:34:51.786800+00:00",
@@ -834,6 +834,11 @@
     "link": "https://piqmarkets.com/story/nvidia-weighs-board-changes-after-huang-reinstatement-semafor-reports",
     "title": "Nvidia weighs board changes after Huang reinstatement, Semafor reports"
   },
+  "7012a4148e4601e13d6a4bd23b9dee7e33d5d8b22698a020a85bcc28c0b8a3da": {
+    "first_seen": "2026-12-09T05:40:50.297948+00:00",
+    "link": "https://piqmarkets.com/story/nexo-seeks-two-crypto-exchange-acquisitions-by-year-end",
+    "title": "Nexo seeks two crypto exchange acquisitions by year-end"
+  },
   "7110e631c41741dc1c455336cb5619552e57626582837ca70d7e22ca7de7bb78": {
     "first_seen": "2026-11-26T05:00:00.426674+00:00",
     "link": "https://piqmarkets.com/story/china-hotpot-chain-niu-new-sukiyaki-faces-criticism-over-make-up-rule-for-female-staff",
@@ -859,20 +864,10 @@
     "link": "https://piqmarkets.com/story/apple-says-openai-misappropriated-at-least-481-trade-secrets",
     "title": "Apple says OpenAI misappropriated at least 481 trade secrets"
   },
-  "73476d6fbd68fef664e346ab622f1057b4ec4260af1d8226894ce8588648d684": {
-    "first_seen": "2026-11-25T12:49:46.772658+00:00",
-    "link": "https://piqmarkets.com/story/consolidated-analytics-plans-live-market-feeds-for-loandna-platform",
-    "title": "Consolidated Analytics plans live market feeds for loanDNA platform"
-  },
   "735c682cbfb19867c93f4ae50dbb4cea74a545d0354d4c229f7b5d5eab580f79": {
     "first_seen": "2026-11-30T22:29:55.495011+00:00",
     "link": "https://piqmarkets.com/story/aderans-partners-with-startup-to-market-hair-regeneration-in-north-america",
     "title": "Aderans partners with startup to market hair regeneration in North America"
-  },
-  "740f7f359c4065bd5573db805263a510bd62c0ec09b5811167c5283c90805556": {
-    "first_seen": "2026-11-25T12:49:46.772658+00:00",
-    "link": "https://piqmarkets.com/story/eu-court-finds-commission-failed-to-act-on-promised-farm-cage-ban",
-    "title": "EU court finds Commission failed to act on promised farm cage ban"
   },
   "75050ceaaefc7067173d70bdce6e8c9fb201f539491a22d66c4a04234e7ffc16": {
     "first_seen": "2026-12-08T07:40:01.349128+00:00",
@@ -913,11 +908,6 @@
     "first_seen": "2026-12-02T10:47:41.793329+00:00",
     "link": "https://piqmarkets.com/story/planet-a-raises-200m-second-fund-widening-mandate-beyond-climate-tech",
     "title": "Planet A raises €200M second fund, widening mandate beyond climate tech"
-  },
-  "7b130e76ab628dbc245ed5e719a0c9c6e11571efd9339d5353dd833864d96520": {
-    "first_seen": "2026-11-25T12:49:46.772658+00:00",
-    "link": "https://piqmarkets.com/story/polestar-net-loss-widens-to-403m-as-revenue-falls-14",
-    "title": "Polestar net loss widens to $403M as revenue falls 14%"
   },
   "7b549748fd86e2414029412f00881cf37c209ce229da9ca8be9613752789a1de": {
     "first_seen": "2026-12-04T17:55:23.990597+00:00",
@@ -968,6 +958,11 @@
     "first_seen": "2026-12-07T21:50:50.117507+00:00",
     "link": "https://piqmarkets.com/story/lucid-matter-wins-nsf-grant-to-build-quantum-diamond-brain-scanner",
     "title": "Lucid Matter wins NSF grant to build quantum diamond brain scanner"
+  },
+  "7f32da2ddded5227eb53780c68f6e7e112006ae71815681d68e18596003d32ab": {
+    "first_seen": "2026-12-09T05:40:50.297948+00:00",
+    "link": "https://piqmarkets.com/story/meta-board-removes-bosworth-s-officer-status-keeps-him-as-cto",
+    "title": "Meta board removes Bosworth's officer status, keeps him as CTO"
   },
   "80e375ef80c15d4b324a56cd2426df0e81f3748e9048d72854b7fe71d31eaf2b": {
     "first_seen": "2026-11-25T22:29:27.307364+00:00",
@@ -1054,10 +1049,20 @@
     "link": "https://piqmarkets.com/story/chinese-shoppers-favor-sub-500-yuan-down-jackets-over-premium-brands",
     "title": "Chinese shoppers favor sub-500 yuan down jackets over premium brands"
   },
+  "8b483962646f98de631f99f619b7fe03822b9de900405b94a58a5bea80f7fff9": {
+    "first_seen": "2026-12-09T05:40:50.297948+00:00",
+    "link": "https://piqmarkets.com/story/ancora-urges-owens-corning-board-to-review-sale-or-roofing-split",
+    "title": "Ancora urges Owens Corning board to review sale or roofing split"
+  },
   "8baa111b091446e6f33650a5ccfd01db7134b2a36328b88f637ca2cfeef23c17": {
     "first_seen": "2026-11-25T22:29:27.307364+00:00",
     "link": "https://piqmarkets.com/story/doj-indicts-former-ransomware-firm-cto-over-alleged-victim-fraud",
     "title": "DOJ indicts former ransomware firm CTO over alleged victim fraud"
+  },
+  "8bb0c1ed35ccd632223f4a46055e71631728295eb2e35fd88a6095809dae49a0": {
+    "first_seen": "2026-12-09T05:40:50.297948+00:00",
+    "link": "https://piqmarkets.com/story/kawasaki-heavy-plans-to-restart-dormant-dock-for-lng-shipbuilding-by-2030",
+    "title": "Kawasaki Heavy plans to restart dormant dock for LNG shipbuilding by 2030"
   },
   "8bbe8d44797e45509bcc8c06e12eb01d2f5d3f50c00d7eec4c7539b3290e899e": {
     "first_seen": "2026-12-03T13:20:22.004891+00:00",
@@ -1088,6 +1093,11 @@
     "first_seen": "2026-11-30T22:29:55.495011+00:00",
     "link": "https://piqmarkets.com/story/valve-cancels-february-steam-next-fest-citing-review-backlog",
     "title": "Valve cancels February Steam Next Fest, citing review backlog"
+  },
+  "904a0567e479e57a8091eca73bbba760a1955642a762d64589027674957edc40": {
+    "first_seen": "2026-12-09T05:40:50.297948+00:00",
+    "link": "https://piqmarkets.com/story/mitsui-appoints-kenichiro-yamaguchi-as-ceo-citing-energy-background",
+    "title": "Mitsui appoints Kenichiro Yamaguchi as CEO, citing energy background"
   },
   "904fae56cd8dc10426b56985795a19d9d76e63617b02d17080a108a1f5ab97b8": {
     "first_seen": "2026-11-25T22:29:27.307364+00:00",
@@ -1123,11 +1133,6 @@
     "first_seen": "2026-12-06T17:05:04.198550+00:00",
     "link": "https://piqmarkets.com/story/authentic-brands-lines-up-banks-for-new-york-ipo-sky-news-reports",
     "title": "Authentic Brands lines up banks for New York IPO, Sky News reports"
-  },
-  "9459bab0a4cbee0a0da7d3a5e241b23eeb5c44b6d66aa4df4b89ccf8f39bab30": {
-    "first_seen": "2026-11-25T12:49:46.772658+00:00",
-    "link": "https://piqmarkets.com/story/deere-forecasts-fiscal-2027-net-income-below-analyst-estimates",
-    "title": "Deere forecasts fiscal 2027 net income below analyst estimates"
   },
   "94642962f654787e20b882bccf4b333da7b1d7256f5ecb1162a1f11054521c25": {
     "first_seen": "2026-11-30T22:29:55.495011+00:00",
@@ -1184,11 +1189,6 @@
     "link": "https://piqmarkets.com/story/proposed-us-and-china-biotech-curbs-stall-drug-licensing-deals",
     "title": "Proposed US and China biotech curbs stall drug licensing deals"
   },
-  "9b0e01b9a2385979494af2686a1210cbced9cc338d12ba853e6d9cfd7d6829c6": {
-    "first_seen": "2026-11-25T12:49:46.772658+00:00",
-    "link": "https://piqmarkets.com/story/ripple-signs-yap-kredi-to-custody-technology-for-turkish-crypto-platform",
-    "title": "Ripple signs Yapı Kredi to custody technology for Turkish crypto platform"
-  },
   "9b1c4fec8059ee3f9df7bcbd1701352f572e5c51a9e4e58f418349ab5d62a9b6": {
     "first_seen": "2026-11-26T15:10:56.307163+00:00",
     "link": "https://piqmarkets.com/story/south-korea-rail-union-begins-work-to-rule-korail-cancels-four-trains",
@@ -1208,11 +1208,6 @@
     "first_seen": "2026-12-04T17:55:23.990597+00:00",
     "link": "https://piqmarkets.com/story/botswana-star-rough-diamond-to-tour-before-cutting-and-2027-geneva-auction",
     "title": "Botswana Star rough diamond to tour before cutting and 2027 Geneva auction"
-  },
-  "9e82925bd0890c2ce3be929761629d3c2f5d157d05c78f249690660dc4d301d7": {
-    "first_seen": "2026-11-25T12:49:46.772658+00:00",
-    "link": "https://piqmarkets.com/story/walmart-lidl-cut-thanksgiving-meal-kit-prices-as-turkey-costs-rise",
-    "title": "Walmart, Lidl cut Thanksgiving meal kit prices as turkey costs rise"
   },
   "9f63d8b4229521e75416372081509490386976cedde4e8da6d9dd376099fa777": {
     "first_seen": "2026-12-07T21:50:50.117507+00:00",
@@ -1353,11 +1348,6 @@
     "first_seen": "2026-11-28T18:54:55.436740+00:00",
     "link": "https://piqmarkets.com/story/russia-s-neiry-opens-orders-for-pigeon-aerial-photography-service",
     "title": "Russia's Neiry opens orders for pigeon aerial photography service"
-  },
-  "acb61f3b116ef84b7c7afb1b6018973ec7a0710e2eafaf43f4a262ca66e7b841": {
-    "first_seen": "2026-11-25T12:49:46.772658+00:00",
-    "link": "https://piqmarkets.com/story/flipkart-ceo-kalyan-krishnamurthy-to-step-down-after-11-years",
-    "title": "Flipkart CEO Kalyan Krishnamurthy to step down after 11 years"
   },
   "acb77731df7319c928a73929ad9f45a302bdf4fa07cb4c25baf1d374fc86926c": {
     "first_seen": "2026-11-28T01:57:54.486963+00:00",
@@ -1518,6 +1508,11 @@
     "first_seen": "2026-12-08T07:40:01.349128+00:00",
     "link": "https://piqmarkets.com/story/solina-chau-foundation-gives-hk-150-million-to-hong-kong-medical-schools",
     "title": "Solina Chau foundation gives HK$150 million to Hong Kong medical schools"
+  },
+  "c10c6b5deecd011b32e2e6084698477c8ef57949c67903403fdb767176e75685": {
+    "first_seen": "2026-12-09T05:40:50.297948+00:00",
+    "link": "https://piqmarkets.com/story/thailand-s-auto-industry-seeks-middle-east-trade-deals-to-lift-exports",
+    "title": "Thailand's auto industry seeks Middle East trade deals to lift exports"
   },
   "c12f829ebba79dcd7e096a62d7ecfdaf1da8699ad93cab66153c4ef20bcd1c1f": {
     "first_seen": "2026-11-28T01:57:54.486963+00:00",
@@ -1749,10 +1744,10 @@
     "link": "https://piqmarkets.com/story/manulife-reports-unauthorized-access-to-internal-app-in-hong-kong",
     "title": "Manulife reports unauthorized access to internal app in Hong Kong"
   },
-  "dea5be526208a35245e5e70857e14438e628178a735e91523046df9d2d0694e4": {
-    "first_seen": "2026-11-25T12:49:46.772658+00:00",
-    "link": "https://piqmarkets.com/story/botswana-to-take-5-free-stake-in-mines-on-state-concessions",
-    "title": "Botswana to take 5% free stake in mines on state concessions"
+  "dea7e18b4f1127a14d495bdd9c8548f7286f36ae699030ca512b39e957e6116f": {
+    "first_seen": "2026-12-09T05:40:50.297948+00:00",
+    "link": "https://piqmarkets.com/story/chubb-survey-finds-74-of-wealthy-clients-lack-excess-liability-cover",
+    "title": "Chubb survey finds 74% of wealthy clients lack excess liability cover"
   },
   "deb1055c40b3283be60668fba17938b2eedccc046d9d539f64dcf4201dad98b1": {
     "first_seen": "2026-12-04T17:55:23.990597+00:00",
@@ -1823,11 +1818,6 @@
     "first_seen": "2026-12-08T20:22:50.593280+00:00",
     "link": "https://piqmarkets.com/story/lululemon-to-exit-footwear-and-cut-related-jobs-bloomberg-reports",
     "title": "Lululemon to exit footwear and cut related jobs, Bloomberg reports"
-  },
-  "e81b8bc5560ad80e58c78fdcd0ccf6418069b4c3a2b94c595db4bb6fcc82fad1": {
-    "first_seen": "2026-11-25T12:49:46.772658+00:00",
-    "link": "https://piqmarkets.com/story/marketers-reuse-tiktok-shop-creator-videos-in-meta-ads",
-    "title": "Marketers reuse TikTok Shop creator videos in Meta ads"
   },
   "e8d6052244808e2590d79d8fa186d76f35b35894d1b03ae4f71845ed06be319e": {
     "first_seen": "2026-11-27T18:56:20.121955+00:00",
@@ -1949,11 +1939,6 @@
     "link": "https://piqmarkets.com/story/thames-water-lenders-offer-40-debt-write-off-in-10bn-rescue-plan",
     "title": "Thames Water lenders offer 40% debt write-off in £10bn rescue plan"
   },
-  "f80f7585173a0dd4b257568f36c4d3ad564d0e2ac2ed82e2764932323f15d2e6": {
-    "first_seen": "2026-11-25T12:49:46.772658+00:00",
-    "link": "https://piqmarkets.com/story/easyjet-to-retire-54-a319s-as-fuel-costs-cut-profit",
-    "title": "easyJet to retire 54 A319s as fuel costs cut profit"
-  },
   "f886bcc9ceff1c321a067aaa6f788f0bbeee7ab2706369b235589093ea8435ea": {
     "first_seen": "2026-11-30T22:29:55.495011+00:00",
     "link": "https://piqmarkets.com/story/niger-strips-cnpc-of-undeveloped-agadem-oil-fields-after-deadline-lapses",
@@ -1974,25 +1959,40 @@
     "link": "https://piqmarkets.com/story/uk-retail-sales-growth-slows-as-black-friday-fails-to-lift-high-streets",
     "title": "UK retail sales growth slows as Black Friday fails to lift high streets"
   },
+  "fc59812c7d35ed5bd16e6ecce36fff04c31f5601cfa65d247273c5e0e626d6b9": {
+    "first_seen": "2026-12-09T05:40:50.297948+00:00",
+    "link": "https://piqmarkets.com/story/ocean-park-posts-hk-385-million-deficit-up-40-on-lower-investment-income",
+    "title": "Ocean Park posts HK$385 million deficit, up 40% on lower investment income"
+  },
+  "fc66834a4c894772b3bce023cbb6b4e377e929cf6e0268d40a38a77997e40ce1": {
+    "first_seen": "2026-12-09T05:40:50.297948+00:00",
+    "link": "https://piqmarkets.com/story/vevo-to-wind-down-operations-through-first-quarter-of-2027",
+    "title": "Vevo to wind down operations through first quarter of 2027"
+  },
   "fca420c693d4c2c6b6cb71360e0a898e1c330e7803eefb4b65d3f028512b8245": {
     "first_seen": "2026-12-03T13:20:22.004891+00:00",
     "link": "https://piqmarkets.com/story/fire-breaks-out-at-pecom-petrochemicals-plant-in-argentina-s-chubut",
     "title": "Fire breaks out at PECOM petrochemicals plant in Argentina's Chubut"
+  },
+  "fcfee70d326ec14cebe4b7ee7178c0ae046c533ca5a6fab54c0bef4f6043751a": {
+    "first_seen": "2026-12-09T05:40:50.297948+00:00",
+    "link": "https://piqmarkets.com/story/navan-raises-fiscal-2027-revenue-forecast-to-963m-to-965m",
+    "title": "Navan raises fiscal 2027 revenue forecast to $963M to $965M"
   },
   "fd27e3c8a1eb2660440b22c83b3bee0561be16961ed9afaa62c13e9b52678278": {
     "first_seen": "2026-12-06T17:05:04.198550+00:00",
     "link": "https://piqmarkets.com/story/bbc-call-centres-face-hostile-calls-over-proposed-streaming-licence-fee",
     "title": "BBC call centres face hostile calls over proposed streaming licence fee"
   },
+  "fd9f7801e1556f0cb7e40e03df0f164e4155464bd480b90abbe06f3a2e71455c": {
+    "first_seen": "2026-12-09T05:40:50.297948+00:00",
+    "link": "https://piqmarkets.com/story/employers-warn-union-access-requests-under-new-uk-law-are-not-working",
+    "title": "Employers warn union access requests under new UK law are not working"
+  },
   "fe0ac19b9170a2d7f1fcd0dc5d87bd1ca6d0bb447476826b4c37c198b522822a": {
     "first_seen": "2026-12-08T07:40:01.349128+00:00",
     "link": "https://piqmarkets.com/story/bangladesh-factories-fire-or-suspend-2-500-garment-workers-after-wage-protests",
     "title": "Bangladesh factories fire or suspend 2,500 garment workers after wage protests"
-  },
-  "ff72e86048d0572d9ecc9949b1aa75fcab93353bd409b3f2c33dce05a00f9bf5": {
-    "first_seen": "2026-11-25T12:49:46.772658+00:00",
-    "link": "https://piqmarkets.com/story/mizuho-s-avendus-to-double-india-wealth-managers-to-150",
-    "title": "Mizuho's Avendus to double India wealth managers to 150"
   },
   "ffdbea38bf6a25cc9a7f042440e5da32d7ca1dc98e02cd702aadbae4e3a53930": {
     "first_seen": "2026-11-26T15:10:56.307163+00:00",
