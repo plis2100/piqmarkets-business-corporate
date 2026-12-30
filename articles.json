@@ -14,6 +14,11 @@
     "link": "https://piqmarkets.com/story/kyiv-independent-names-10-ukrainian-defense-tech-companies-to-watch-in-2027",
     "title": "Kyiv Independent names 10 Ukrainian defense tech companies to watch in 2027"
   },
+  "03646c48be0595d2bee3169376ed6dab2a3c83effa634b1df886ff3b90a8222c": {
+    "first_seen": "2026-12-30T00:35:46.033304+00:00",
+    "link": "https://piqmarkets.com/story/future-ventures-closes-fifth-fund-at-275m-citing-spacex-returns",
+    "title": "Future Ventures closes fifth fund at $275M, citing SpaceX returns"
+  },
   "03e85d477a6c538ee6aa428275a4ab718d1a468863d4c7715f63e7fc4bb3726b": {
     "first_seen": "2026-12-25T13:42:01.131262+00:00",
     "link": "https://piqmarkets.com/story/aia-hong-kong-files-police-report-over-alleged-dark-web-sale-of-customer-data",
@@ -944,11 +949,6 @@
     "link": "https://piqmarkets.com/story/westjet-to-cut-flights-4-5-from-january-11-citing-fuel-costs",
     "title": "WestJet to cut flights 4.5% from January 11, citing fuel costs"
   },
-  "759a202348cba3c44d04cc46d09bb23ae64dbe8e56cacd9efcac7acb43df22a0": {
-    "first_seen": "2026-12-15T05:02:12.057200+00:00",
-    "link": "https://piqmarkets.com/story/microsoft-says-azure-outage-ran-over-11-hours-disrupted-indigo-bookings",
-    "title": "Microsoft says Azure outage ran over 11 hours, disrupted IndiGo bookings"
-  },
   "761ce6c644b6a87a043044f877231e0a1ac216d5dd3e915f984064860d19648b": {
     "first_seen": "2026-12-26T12:58:03.521594+00:00",
     "link": "https://piqmarkets.com/story/pierce-fire-truck-output-lags-despite-150m-expansion-oshkosh-says",
@@ -968,6 +968,11 @@
     "first_seen": "2026-12-22T16:43:04.705220+00:00",
     "link": "https://piqmarkets.com/story/buhler-repays-final-chf-240m-tranche-of-2017-bond",
     "title": "Bühler repays final CHF 240M tranche of 2017 bond"
+  },
+  "79cf040a2ab869b9adb36b99e3db6fdb4eaf849298ee9704f1dace1853a93edc": {
+    "first_seen": "2026-12-30T00:35:46.033304+00:00",
+    "link": "https://piqmarkets.com/story/chinese-tissue-imports-hit-record-in-japan-reviving-steel-crisis-fears",
+    "title": "Chinese tissue imports hit record in Japan, reviving steel-crisis fears"
   },
   "7a2022066d3671a966ba9e4f59eaf71a5fe184c616381e6c2f4cc25712c27258": {
     "first_seen": "2026-12-17T16:31:16.293466+00:00",
@@ -1063,11 +1068,6 @@
     "first_seen": "2026-12-18T18:52:33.484476+00:00",
     "link": "https://piqmarkets.com/story/gm-slows-push-to-move-suppliers-out-of-china-sources-say",
     "title": "GM slows push to move suppliers out of China, sources say"
-  },
-  "833cd4dd10fed080428ea9bfe9c580a566dfc397dc58384eeaafad1d6911e298": {
-    "first_seen": "2026-12-15T05:02:12.057200+00:00",
-    "link": "https://piqmarkets.com/story/oracle-resold-microsoft-s-returned-gpu-cluster-at-12-premium",
-    "title": "Oracle resold Microsoft's returned GPU cluster at 12% premium"
   },
   "83b66d6e41885f81e6fc75258089b08928d67aa8863d04947e3af5854d5473ab": {
     "first_seen": "2026-12-29T18:49:16.135382+00:00",
@@ -1174,15 +1174,10 @@
     "link": "https://piqmarkets.com/story/group-ib-says-ai-attack-servers-doubled-since-november",
     "title": "Group-IB says AI attack servers doubled since November"
   },
-  "91d406b02a29a30a2b34fdec33b918403e67e4db5739902e6afe826f37507715": {
-    "first_seen": "2026-12-15T05:02:12.057200+00:00",
-    "link": "https://piqmarkets.com/story/general-atomics-plans-about-600m-outlay-to-restart-reaper-production",
-    "title": "General Atomics plans about $600M outlay to restart Reaper production"
-  },
-  "91eb5429209d0e6251b2deb00f3dc995977c571381ac79a672e28df2b988bd26": {
-    "first_seen": "2026-12-15T05:02:12.057200+00:00",
-    "link": "https://piqmarkets.com/story/antares-nuclear-raises-465m-series-d-at-4b-valuation",
-    "title": "Antares Nuclear raises $465M Series D at $4B valuation"
+  "922c452a508f26a40a8f5163dc8f862715ed54d2eccfcd33e2b55feefcc714ee": {
+    "first_seen": "2026-12-30T00:35:46.033304+00:00",
+    "link": "https://piqmarkets.com/story/asics-develops-sneaker-that-can-be-put-on-with-one-finger",
+    "title": "ASICS develops sneaker that can be put on with one finger"
   },
   "931fe9c3c9cfb5cf81cf9dcddd8be3920b22d10c0004a7fe629385586c21da13": {
     "first_seen": "2026-12-29T18:49:16.135382+00:00",
@@ -1628,6 +1623,11 @@
     "first_seen": "2026-12-18T22:45:28.966917+00:00",
     "link": "https://piqmarkets.com/story/toyota-group-union-plans-15-000-yen-base-pay-raise-target",
     "title": "Toyota group union plans 15,000 yen base pay raise target"
+  },
+  "d4210b7bf3f38407524ca916a2d14ba4fad1f3ff5ef166c6fd67136067dc8a2f": {
+    "first_seen": "2026-12-30T00:35:46.033304+00:00",
+    "link": "https://piqmarkets.com/story/frontera-excelerate-finalize-colombia-floating-lng-import-vessel-deal",
+    "title": "Frontera, Excelerate finalize Colombia floating LNG import vessel deal"
   },
   "d439b768147bc5e8f80758f56e5a785b08021592572672b6b9b1bb24160cbe88": {
     "first_seen": "2026-12-16T21:42:12.515007+00:00",
